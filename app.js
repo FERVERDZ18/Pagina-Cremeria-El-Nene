@@ -117,6 +117,8 @@ function renderStoreInfo(info) {
 // ==========================================
 function renderBestsellers(productos) {
   const track = document.getElementById('bestsellers-track');
+  const prevBtn = document.getElementById('carousel-prev');
+  const nextBtn = document.getElementById('carousel-next');
   const bestsellers = productos.filter(p => p.mas_vendido);
   if (bestsellers.length === 0) return;
 
@@ -141,6 +143,18 @@ function renderBestsellers(productos) {
   // Duplicamos los elementos para que el bucle dé la vuelta sin cortes
   track.innerHTML = bestsellers.map(buildCard).join('') + bestsellers.map(buildCard).join('');
 
+  // Desactivar scroll-snap y scroll-behavior CSS para que el desplazamiento continuo y por flecha sea inmediato
+  track.style.scrollSnapType = 'none';
+  track.style.scrollBehavior = 'auto';
+
+  let pos = 0;
+  let isPaused = false;
+  let isStepping = false;
+  let resumeTimer = null;
+  let animFrameId = null;
+  let lastFrameTime = performance.now();
+  const speedPxPerSec = 32;
+
   const getStep = () => {
     const card = track.querySelector('.bestseller-card');
     if (!card) return 340;
@@ -151,26 +165,23 @@ function renderBestsellers(productos) {
 
   const getHalfWidth = () => track.scrollWidth / 2;
 
-  const normalizeLoop = () => {
+  const wrapPos = (value) => {
     const half = getHalfWidth();
-    if (half <= 0) return;
-    if (track.scrollLeft >= half) {
-      track.scrollLeft -= half;
-    } else if (track.scrollLeft <= 0) {
-      track.scrollLeft += half;
-    }
+    if (half <= 0) return value;
+    return ((value % half) + half) % half;
   };
 
   requestAnimationFrame(() => {
-    track.scrollBehavior = 'auto';
-    track.scrollLeft = getHalfWidth();
+    pos = 0;
+    track.scrollLeft = 0;
   });
 
-  // Animación suave de desplazamiento por pasos (easing cúbico)
-  let animFrameId = null;
-  const smoothStepBy = (deltaX, duration = 650) => {
+  const smoothStepBy = (deltaX, duration = 500) => {
     if (animFrameId) cancelAnimationFrame(animFrameId);
-    const startLeft = track.scrollLeft;
+    clearTimeout(resumeTimer);
+
+    isStepping = true;
+    const startPos = pos;
     const startTime = performance.now();
 
     const easeInOutCubic = (t) =>
@@ -179,73 +190,64 @@ function renderBestsellers(productos) {
     const frame = (now) => {
       const elapsed = now - startTime;
       const progress = Math.min(elapsed / duration, 1);
-      track.scrollBehavior = 'auto';
-      track.scrollLeft = startLeft + deltaX * easeInOutCubic(progress);
-      normalizeLoop();
+      pos = wrapPos(startPos + deltaX * easeInOutCubic(progress));
+      track.scrollLeft = pos;
 
       if (progress < 1) {
         animFrameId = requestAnimationFrame(frame);
+      } else {
+        isStepping = false;
+        lastFrameTime = performance.now();
+        resumeTimer = setTimeout(() => {
+          isPaused = false;
+          lastFrameTime = performance.now();
+        }, 1200);
       }
     };
 
     animFrameId = requestAnimationFrame(frame);
   };
 
-  const moveNext = () => {
-    normalizeLoop();
-    smoothStepBy(getStep(), 700);
-  };
-
-  const movePrev = () => {
-    normalizeLoop();
-    smoothStepBy(-getStep(), 700);
-  };
-
-  document.getElementById('carousel-prev').addEventListener('click', () => {
-    pauseAuto();
-    movePrev();
-    resumeAuto();
+  prevBtn.addEventListener('click', (e) => {
+    e.preventDefault();
+    isPaused = true;
+    smoothStepBy(-getStep(), 500);
   });
 
-  document.getElementById('carousel-next').addEventListener('click', () => {
-    pauseAuto();
-    moveNext();
-    resumeAuto();
+  nextBtn.addEventListener('click', (e) => {
+    e.preventDefault();
+    isPaused = true;
+    smoothStepBy(getStep(), 500);
   });
 
-  // Deslizamiento lento y constante en bucle con pausa al interactuar
-  let isPaused = false;
-  let continuousId = null;
-  let lastFrameTime = performance.now();
-  const speedPxPerSec = 28; // Velocidad suave y tranquila
-
+  // Bucle continuo independiente de hover (avanza solo desde que carga la página)
   const continuousTick = (now) => {
     const dt = Math.min((now - lastFrameTime) / 1000, 0.1);
     lastFrameTime = now;
 
-    if (!isPaused && getHalfWidth() > 0) {
-      track.scrollBehavior = 'auto';
-      track.scrollLeft += speedPxPerSec * dt;
-      normalizeLoop();
+    const half = getHalfWidth();
+    if (!isPaused && !isStepping && half > 0) {
+      pos = wrapPos(pos + speedPxPerSec * dt);
+      track.scrollLeft = pos;
     }
-    continuousId = requestAnimationFrame(continuousTick);
+    requestAnimationFrame(continuousTick);
   };
 
-  const pauseAuto = () => {
+  // Pausa breve solo al tocar o arrastrar en pantalla táctil
+  track.addEventListener('touchstart', () => {
     isPaused = true;
-  };
+    clearTimeout(resumeTimer);
+  }, { passive: true });
 
-  const resumeAuto = () => {
-    lastFrameTime = performance.now();
-    isPaused = false;
-  };
+  track.addEventListener('touchend', () => {
+    pos = wrapPos(track.scrollLeft);
+    resumeTimer = setTimeout(() => {
+      isPaused = false;
+      lastFrameTime = performance.now();
+    }, 1000);
+  });
 
-  track.addEventListener('mouseenter', pauseAuto);
-  track.addEventListener('mouseleave', resumeAuto);
-  track.addEventListener('touchstart', pauseAuto, { passive: true });
-  track.addEventListener('touchend', () => setTimeout(resumeAuto, 800));
-
-  continuousId = requestAnimationFrame(continuousTick);
+  requestAnimationFrame(continuousTick);
 }
 
 // ==========================================
