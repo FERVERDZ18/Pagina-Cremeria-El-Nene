@@ -1,0 +1,538 @@
+{
+  "negocio": {
+    "nombre": "Cremerías El Nene",
+    "horario": "Lunes a Domingo · 8:00 AM – 8:00 PM",
+    "telefono_mostrar": "+52 1 55 2205 3854",
+    "telefono_link": "+525522053854",
+    "whatsapp": "5215522053854",
+    "direccion": "Cremerías El Nene · Gustavo A. Madero, Ciudad de México",
+    "maps_embed": "https://www.google.com/maps?q=19.5722454,-99.1314373&hl=es&z=17&output=embed",
+    "maps_url": "https://www.google.com/maps/place/Cremeria+El+Nene/@19.5719058,-99.1317804,20.25z/data=!4m6!3m5!1s0x85d1f71dab9dbb3f:0x1c8e650359807427!8m2!3d19.5722454!4d-99.1314373!16s%2Fg%2F11h8l182_v?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+  },
+  "categorias": [
+    "Embutidos",
+    "Quesos",
+    "Lácteos y Crema",
+    "Abarrotes"
+  ],
+  "productos": [
+    {
+      "id": "jamon-de-pierna-horneado-manantiales",
+      "nombre": "Jamón de Pierna Horneado Manantiales",
+      "categoria": "Embutidos",
+      "precio": "$148 / kg",
+      "descripcion": "Rebanado al momento, bajo en grasa",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ham_(4).jpg?width=600",
+      "mas_vendido": true,
+      "receta": {
+        "titulo": "Sándwich Club de Jamón y Queso",
+        "fuente": "TikTok",
+        "tiempo": "15 min · 2 porciones",
+        "ingredientes": [
+          "200 g de Jamón de Pierna Horneado Manantiales",
+          "4 rebanadas de queso manchego",
+          "Pan de caja dorado con mantequilla",
+          "Lechuga, jitomate y aderezo de chipotle"
+        ],
+        "pasos": [
+          "Unta mantequilla en el pan y tuéstalo ligeramente en el comal.",
+          "Coloca capas de jamón de pierna y queso manchego hasta que gratine.",
+          "Agrega lechuga fresca, jitomate y aderezo al gusto antes de cerrar."
+        ],
+        "link": "https://www.tiktok.com/search?q=sandwich%20club%20jamon%20y%20queso"
+      }
+    },
+    {
+      "id": "queso-oaxaca-artesanal",
+      "nombre": "Queso Oaxaca Artesanal",
+      "categoria": "Quesos",
+      "precio": "$115 / kg",
+      "descripcion": "Hebra suave, 100% leche fresca",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Queso_Oaxaca.jpg?width=600",
+      "mas_vendido": true,
+      "receta": {
+        "titulo": "Queso Fundido con Chorizo",
+        "fuente": "YouTube",
+        "tiempo": "20 min · 4 porciones",
+        "ingredientes": [
+          "400 g de Queso Oaxaca Artesanal deshebrado",
+          "150 g de chorizo ranchero",
+          "2 chiles poblanos asados en rajas",
+          "Tortillas de harina o maíz"
+        ],
+        "pasos": [
+          "Fríe el chorizo en una cazuela o sartén hasta que quede dorado.",
+          "Agrega las rajas de chile poblano y mezcla por 2 minutos.",
+          "Cubre con el queso Oaxaca a fuego bajo hasta que funda por completo y sirve."
+        ],
+        "link": "https://www.youtube.com/results?search_query=queso+fundido+con+chorizo"
+      }
+    },
+    {
+      "id": "crema-alpura",
+      "nombre": "Crema Alpura",
+      "categoria": "Lácteos y Crema",
+      "precio": "$40 / L",
+      "descripcion": "Crema ácida entera de consistencia espesa, ideal para chilaquiles, tacos dorados y postres.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Sour_Cream.jpg?width=600",
+      "mas_vendido": true,
+      "receta": {
+        "titulo": "Papas a la Crema Gratinadas",
+        "fuente": "YouTube",
+        "tiempo": "25 min · 4 porciones",
+        "ingredientes": [
+          "1 taza de Crema Alpura",
+          "4 papas medianas cocidas en cubos",
+          "150 g de queso manchego rallado",
+          "Mantequilla, ajo en polvo, sal y pimienta"
+        ],
+        "pasos": [
+          "Saltea las papas cocidas con mantequilla durante 5 minutos.",
+          "Baja el fuego e incorpora la Crema Alpura con sal y pimienta.",
+          "Cubre con queso manchego, tapa 3 minutos para gratinar y sirve caliente."
+        ],
+        "link": "https://www.youtube.com/results?search_query=papas+a+la+crema+gratinadas+receta"
+      }
+    },
+    {
+      "id": "huevo-blanco",
+      "nombre": "Huevo Blanco",
+      "categoria": "Abarrotes",
+      "precio": "$40 / kg",
+      "descripcion": "Surtido diario, fresco y grande",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Huevos_oaxaca.jpg?width=600",
+      "mas_vendido": true,
+      "receta": {
+        "titulo": "Omelette de Jamón, Queso y Espinacas",
+        "fuente": "Revista",
+        "tiempo": "10 min · 1 porción",
+        "ingredientes": [
+          "3 piezas de Huevo Blanco",
+          "2 rebanadas de jamón de pavo picado",
+          "50 g de queso Oaxaca o manchego",
+          "Un puñado de espinacas, sal y pimienta"
+        ],
+        "pasos": [
+          "Bate los huevos con sal y pimienta hasta espumar ligeramente.",
+          "Vierte en un sartén con mantequilla a fuego medio-bajo.",
+          "Agrega jamón, queso y espinacas, dobla por la mitad y cocina 2 minutos más."
+        ],
+        "link": "https://www.kiwilimon.com/buscar?q=omelette+de+jamon+y+queso"
+      }
+    },
+    {
+      "id": "crema-lala",
+      "nombre": "Crema Lala",
+      "categoria": "Lácteos y Crema",
+      "precio": "$38 / L",
+      "descripcion": "Crema ácida tradicional de sabor suave y textura cremosa para todo tipo de antojitos.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Sour_Cream.jpg?width=600",
+      "mas_vendido": true,
+      "receta": {
+        "titulo": "Chilaquiles Verdes Cremosos",
+        "fuente": "YouTube",
+        "tiempo": "20 min · 4 porciones",
+        "ingredientes": [
+          "1 taza de Crema Lala",
+          "Totopos de maíz crujientes",
+          "Salsa verde de tomate y chile serrano",
+          "Queso doble crema, cebolla morada y cilantro"
+        ],
+        "pasos": [
+          "Calienta la salsa verde en una cazuela y mezcla con dos cucharadas de Crema Lala.",
+          "Baña los totopos justo antes de servir para mantenerlos crujientes.",
+          "Decora con más Crema Lala, queso desmoronado y rodajas de cebolla."
+        ],
+        "link": "https://www.youtube.com/results?search_query=chilaquiles+verdes+cremosos+receta"
+      }
+    },
+    {
+      "id": "huevo-san-juan",
+      "nombre": "Huevo San Juan",
+      "categoria": "Abarrotes",
+      "precio": "$50 / kg",
+      "descripcion": "Surtido diario, fresco y grande",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Huevos_oaxaca.jpg?width=600",
+      "mas_vendido": true,
+      "receta": {
+        "titulo": "Omelette de Jamón, Queso y Espinacas",
+        "fuente": "Revista",
+        "tiempo": "10 min · 1 porción",
+        "ingredientes": [
+          "3 piezas de Huevo San Juan",
+          "2 rebanadas de jamón de pavo picado",
+          "50 g de queso Oaxaca o manchego",
+          "Un puñado de espinacas, sal y pimienta"
+        ],
+        "pasos": [
+          "Bate los huevos con sal y pimienta hasta espumar ligeramente.",
+          "Vierte en un sartén con mantequilla a fuego medio-bajo.",
+          "Agrega jamón, queso y espinacas, dobla por la mitad y cocina 2 minutos más."
+        ],
+        "link": "https://www.kiwilimon.com/buscar?q=omelette+de+jamon+y+queso"
+      }
+    },
+    {
+      "id": "jamon-de-pierna-fud",
+      "nombre": "Jamón de Pierna FUD",
+      "categoria": "Embutidos",
+      "precio": "$148 / kg",
+      "descripcion": "Jamón de pierna de cerdo con sabor clásico, rebanado fresco al momento.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ham_(4).jpg?width=600",
+      "mas_vendido": true,
+      "receta": null
+    },
+    {
+      "id": "jamon-de-pavo-delis",
+      "nombre": "Jamón de Pavo DELIS",
+      "categoria": "Embutidos",
+      "precio": "$136 / kg",
+      "descripcion": "Opción ligera de pavo con sabor suave, ideal para lunch diario y sándwiches.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ham_(4).jpg?width=600",
+      "mas_vendido": true,
+      "receta": null
+    },
+    {
+      "id": "jamon-de-pavo-fud",
+      "nombre": "Jamón de Pavo FUD",
+      "categoria": "Embutidos",
+      "precio": "$180 / kg",
+      "descripcion": "Jamón de pavo calidad premium, bajo en grasa y excelente para desayunos.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ham_(4).jpg?width=600",
+      "mas_vendido": true,
+      "receta": null
+    },
+    {
+      "id": "jamon-de-espaldilla-manantiales",
+      "nombre": "Jamón de Espaldilla Manantiales",
+      "categoria": "Embutidos",
+      "precio": "$104 / kg",
+      "descripcion": "Jamón de espaldilla rendidor y de gran sabor, perfecto para tortas y sincronizadas.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ham_(4).jpg?width=600",
+      "mas_vendido": true,
+      "receta": null
+    },
+    {
+      "id": "pechuga-de-pavo-manantiales",
+      "nombre": "Pechuga de Pavo Manantiales",
+      "categoria": "Embutidos",
+      "precio": "$172 / kg",
+      "descripcion": "Pechuga de pavo jugosa y baja en grasa, corte delgado o al gusto.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Italian_Salumi_(coppa_and_mortadella).jpg?width=600",
+      "mas_vendido": true,
+      "receta": null
+    },
+    {
+      "id": "queso-panela-chilchota",
+      "nombre": "Queso Panela Chilchota",
+      "categoria": "Quesos",
+      "precio": "$160 / kg",
+      "descripcion": "Queso panela fresco y ligero, perfecto para asar, ensaladas o comer en cubos.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/WikiCheese_-_Queso_Panela_01.jpg?width=600",
+      "mas_vendido": true,
+      "receta": {
+        "titulo": "Queso Panela Asado en Salsa Verde",
+        "fuente": "YouTube",
+        "tiempo": "20 min · 4 porciones",
+        "ingredientes": [
+          "400 g de Queso Panela Chilchota en rebanadas gruesas",
+          "5 tomates verdes y 2 chiles serranos",
+          "Cilantro, cebolla, ajo y sal al gusto"
+        ],
+        "pasos": [
+          "Asa el queso panela en sartén antiadherente por ambos lados hasta dorar.",
+          "Licúa los tomates cocidos con chile, ajo, cebolla y cilantro.",
+          "Baña el queso asado con la salsa verde caliente y sirve con tortillas."
+        ],
+        "link": "https://www.youtube.com/results?search_query=queso+panela+asado+en+salsa+verde"
+      }
+    },
+    {
+      "id": "queso-panela-fud",
+      "nombre": "Queso Panela FUD",
+      "categoria": "Quesos",
+      "precio": "$172 / kg",
+      "descripcion": "Queso panela suave y bajo en grasa, con consistencia firme que no se deshace.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/WikiCheese_-_Queso_Panela_01.jpg?width=600",
+      "mas_vendido": true,
+      "receta": null
+    },
+    {
+      "id": "manchego-nochebuena",
+      "nombre": "Manchego NocheBuena",
+      "categoria": "Quesos",
+      "precio": "$220 / kg",
+      "descripcion": "Queso manchego semicurado de gran fundido y sabor intenso, en rebanada o trozo.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/QuesoManchego.jpg?width=600",
+      "mas_vendido": true,
+      "receta": {
+        "titulo": "Sincronizadas Crujientes de Manchego y Jamón",
+        "fuente": "YouTube",
+        "tiempo": "10 min · 2 porciones",
+        "ingredientes": [
+          "150 g de Manchego NocheBuena",
+          "4 tortillas de harina",
+          "4 rebanadas de jamón de pierna",
+          "Pico de gallo y aguacate para acompañar"
+        ],
+        "pasos": [
+          "Arma las sincronizadas colocando jamón y abundante queso manchego entre dos tortillas.",
+          "Dora en el comal a fuego bajo hasta que el queso funda completamente.",
+          "Corta en triángulos y sirve con pico de gallo."
+        ],
+        "link": "https://www.youtube.com/results?search_query=sincronizadas+de+jamon+y+queso+manchego"
+      }
+    },
+    {
+      "id": "queso-canasto-chilchota",
+      "nombre": "Queso Canasto Chilchota",
+      "categoria": "Quesos",
+      "precio": "$140 / kg",
+      "descripcion": "Queso fresco estilo canasto de sabor tradicional, ideal para desmoronar o asar.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Queso_fresco.JPG?width=600",
+      "mas_vendido": true,
+      "receta": null
+    },
+    {
+      "id": "queso-doble-crema-chilchota",
+      "nombre": "Queso Doble Crema Chilchota",
+      "categoria": "Quesos",
+      "precio": "$136 / kg",
+      "descripcion": "Queso doble crema suave y cremoso, excelente para enchiladas, gorditas y chilaquiles.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Queso_fresco.JPG?width=600",
+      "mas_vendido": true,
+      "receta": {
+        "titulo": "Enchiladas Suizas con Doble Crema",
+        "fuente": "YouTube",
+        "tiempo": "30 min · 4 porciones",
+        "ingredientes": [
+          "250 g de Queso Doble Crema Chilchota",
+          "12 tortillas de maíz y pollo deshebrado",
+          "1 taza de crema ácida y 500 g de tomate verde",
+          "Cilantro, cebolla y chiles jalapeños"
+        ],
+        "pasos": [
+          "Licúa los tomates cocidos con cilantro, jalapeño y crema.",
+          "Rellena las tortillas con pollo y báñalas con la salsa verde caliente.",
+          "Espolvorea abundante queso doble crema encima y gratina antes de servir."
+        ],
+        "link": "https://www.youtube.com/results?search_query=enchiladas+suizas+con+queso+doble+crema"
+      }
+    },
+    {
+      "id": "queso-doble-crema-durangueno",
+      "nombre": "Queso Doble Crema Durangueño",
+      "categoria": "Quesos",
+      "precio": "$133 / kg",
+      "descripcion": "Queso doble crema estilo durangueño, textura untuosa y sabor lácteo auténtico.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Queso_fresco.JPG?width=600",
+      "mas_vendido": false,
+      "receta": null
+    },
+    {
+      "id": "queso-de-puerco-fud",
+      "nombre": "Queso de Puerco FUD",
+      "categoria": "Embutidos",
+      "precio": "$160 / kg",
+      "descripcion": "Embutido tradicional sazonado con especias, ideal para tortas, botanas y molletes.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Head_cheese-2009.jpg?width=600",
+      "mas_vendido": true,
+      "receta": {
+        "titulo": "Torta Clásica de Queso de Puerco",
+        "fuente": "TikTok",
+        "tiempo": "10 min · 2 porciones",
+        "ingredientes": [
+          "200 g de Queso de Puerco FUD en rebanadas",
+          "2 bolillos crujientes",
+          "Aguacate, cebolla, jitomate y rajas en escabeche"
+        ],
+        "pasos": [
+          "Abre el bolillo y unta una capa ligera de mayonesa o crema.",
+          "Acomoda varias rebanadas de queso de puerco con aguacate y jitomate.",
+          "Corona con chiles en vinagre y disfruta al momento."
+        ],
+        "link": "https://www.tiktok.com/search?q=torta%20de%20queso%20de%20puerco"
+      }
+    },
+    {
+      "id": "queso-de-puerco-manantiales",
+      "nombre": "Queso de Puerco Manantiales",
+      "categoria": "Embutidos",
+      "precio": "$120 / kg",
+      "descripcion": "Embutido tradicional sazonado con especias, ideal para tortas, botanas y molletes.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Head_cheese-2009.jpg?width=600",
+      "mas_vendido": true,
+      "receta": null
+    },
+    {
+      "id": "mortadela-fud",
+      "nombre": "Mortadela FUD",
+      "categoria": "Embutidos",
+      "precio": "$100 / kg",
+      "descripcion": "Mortadela clásica de textura suave, perfecta para tortas, sándwiches o a la plancha.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Mortadella_Bologna_IGP.jpg?width=600",
+      "mas_vendido": true,
+      "receta": {
+        "titulo": "Sándwich de Mortadela a la Plancha con Queso",
+        "fuente": "TikTok",
+        "tiempo": "10 min · 2 porciones",
+        "ingredientes": [
+          "200 g de Mortadela FUD",
+          "Pan bolillo o ciabatta",
+          "Queso manchego y mostaza Dijon"
+        ],
+        "pasos": [
+          "Dora las rebanadas de mortadela en la plancha por 1 minuto de cada lado.",
+          "Coloca queso manchego encima para que se derrita.",
+          "Sirve dentro del pan caliente con un toque de mostaza."
+        ],
+        "link": "https://www.tiktok.com/search?q=sandwich%20de%20mortadela%20a%20la%20plancha"
+      }
+    },
+    {
+      "id": "mortadela-dany",
+      "nombre": "Mortadela Dany",
+      "categoria": "Embutidos",
+      "precio": "$60 / kg",
+      "descripcion": "Mortadela clásica de textura suave, perfecta para tortas, sándwiches o a la plancha.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Mortadella.jpg?width=600",
+      "mas_vendido": false,
+      "receta": null
+    },
+    {
+      "id": "salchicha-fud",
+      "nombre": "Salchicha FUD",
+      "categoria": "Embutidos",
+      "precio": "$80 / kg",
+      "descripcion": "Salchicha fresca y rendidora, ideal para hot dogs, desayunos con huevo o botanas.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Frankfurter_wurst.JPG?width=600",
+      "mas_vendido": true,
+      "receta": {
+        "titulo": "Salchichas a la Diabla para Botana",
+        "fuente": "TikTok",
+        "tiempo": "15 min · 4 porciones",
+        "ingredientes": [
+          "500 g de Salchicha FUD en rodajas",
+          "3 cucharadas de salsa cátsup y 2 de chile chipotle",
+          "1/2 cebolla fileteada y jugo de 1 limón"
+        ],
+        "pasos": [
+          "Dora las rodajas de salchicha junto con la cebolla en un poco de aceite.",
+          "Agrega la salsa cátsup, el chipotle molido y el jugo de limón.",
+          "Cocina 5 minutos hasta caramelizar y sirve con palillos."
+        ],
+        "link": "https://www.tiktok.com/search?q=salchichas%20a%20la%20diabla%20receta"
+      }
+    },
+    {
+      "id": "salchicha-manantiales",
+      "nombre": "Salchicha Manantiales",
+      "categoria": "Embutidos",
+      "precio": "$60 / kg",
+      "descripcion": "Salchicha fresca y rendidora, ideal para hot dogs, desayunos con huevo o botanas.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Sausages_(3166899455).jpg?width=600",
+      "mas_vendido": true,
+      "receta": null
+    },
+    {
+      "id": "salchicha-linea-roja",
+      "nombre": "Salchicha Linea Roja",
+      "categoria": "Embutidos",
+      "precio": "$48 / kg",
+      "descripcion": "Salchicha fresca y rendidora, ideal para hot dogs, desayunos con huevo o botanas.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Sausages_(3166899455).jpg?width=600",
+      "mas_vendido": true,
+      "receta": null
+    },
+    {
+      "id": "tocino-artesanal",
+      "nombre": "Tocino Artesanal",
+      "categoria": "Embutidos",
+      "precio": "$140 / kg",
+      "descripcion": "Tocino ahumado de corte parejo, crujiente al dorar y con aroma irresistible.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Raw_bacon.jpg?width=600",
+      "mas_vendido": true,
+      "receta": {
+        "titulo": "Espárragos o Papas Envueltas en Tocino",
+        "fuente": "TikTok",
+        "tiempo": "20 min · 4 porciones",
+        "ingredientes": [
+          "250 g de Tocino Artesanal",
+          "500 g de papas cambray cocidas o espárragos",
+          "Pimienta negra y un toque de miel o salsa BBQ"
+        ],
+        "pasos": [
+          "Envuelve cada papa cambray o manojo de espárragos con una tira de tocino.",
+          "Dora en sartén o freidora de aire a 190 °C por 12-15 minutos hasta que esté crujiente.",
+          "Sirve caliente como botana o guarnición."
+        ],
+        "link": "https://www.tiktok.com/search?q=papas%20envueltas%20en%20tocino%20receta"
+      }
+    },
+    {
+      "id": "pierna-espanola",
+      "nombre": "Pierna Española",
+      "categoria": "Embutidos",
+      "precio": "$120 / kg",
+      "descripcion": "Pierna horneada estilo española, jugosa y sazonada para tortas y platillos especiales.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Italian_Salumi_(coppa_and_mortadella).jpg?width=600",
+      "mas_vendido": true,
+      "receta": {
+        "titulo": "Torta Caliente de Pierna Española",
+        "fuente": "TikTok",
+        "tiempo": "15 min · 2 porciones",
+        "ingredientes": [
+          "250 g de Pierna Española",
+          "2 teleras o bolillos frescos",
+          "Queso Oaxaca, aguacate, jitomate y chiles en vinagre"
+        ],
+        "pasos": [
+          "Calienta la pierna española en la plancha con un poco de queso Oaxaca.",
+          "Unta mayonesa y frijoles refritos en el pan dorado.",
+          "Rellena con la pierna, aguacate, jitomate y chiles jalapeños."
+        ],
+        "link": "https://www.tiktok.com/search?q=torta%20de%20pierna%20espanola%20receta"
+      }
+    },
+    {
+      "id": "queso-de-puerco-par",
+      "nombre": "Queso de Puerco PAR",
+      "categoria": "Embutidos",
+      "precio": "$80 / kg",
+      "descripcion": "Embutido tradicional sazonado con especias, ideal para tortas, botanas y molletes.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Head_cheese-2009.jpg?width=600",
+      "mas_vendido": false,
+      "receta": null
+    },
+    {
+      "id": "salchicha-viva",
+      "nombre": "Salchicha VIVA",
+      "categoria": "Embutidos",
+      "precio": "$64 / kg",
+      "descripcion": "Salchicha fresca y rendidora, ideal para hot dogs, desayunos con huevo o botanas.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Frankfurter_wurst.JPG?width=600",
+      "mas_vendido": false,
+      "receta": null
+    },
+    {
+      "id": "queso-panela-franja",
+      "nombre": "Queso Panela Franja",
+      "categoria": "Quesos",
+      "precio": "$100 / kg",
+      "descripcion": "Queso panela fresco de excelente rendimiento para desayunos y platillos diarios.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/WikiCheese_-_Queso_Panela_01.jpg?width=600",
+      "mas_vendido": false,
+      "receta": null
+    },
+    {
+      "id": "jamon-de-pavo-chimex",
+      "nombre": "Jamón de Pavo CHIMEX",
+      "categoria": "Embutidos",
+      "precio": "$128 / kg",
+      "descripcion": "Jamón de pavo práctico y económico, rebanado al instante para el diario.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ham_(4).jpg?width=600",
+      "mas_vendido": false,
+      "receta": null
+    }
+  ]
+}

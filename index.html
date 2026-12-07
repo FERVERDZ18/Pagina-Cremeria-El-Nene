@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cremerías El Nene — Catálogo, Recetas y Contacto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       0. BARRA SUPERIOR DE VERSIÓN DE PRUEBA
+       ========================================== -->
+  <div class="dev-banner" role="banner">
+    <div class="container dev-banner-inner">
+      <span class="dev-pill">Versión de prueba</span>
+      <p class="dev-text">
+        <strong>Téc. Fernando Garcia Verduzco</strong>
+      </p>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       1. ENCABEZADO (LOGO + NAVEGACIÓN)
+       ========================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand">
+        <div class="brand-logo-wrap">
+          <img
+            src="logo.jpg"
+            alt="Logo Cremerías El Nene"
+            class="brand-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+          >
+          <span class="brand-badge" style="display:none;">EN</span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name" id="store-name">Cremerías El Nene</span>
+          <span class="brand-tagline">Calidad y frescura diaria en cada corte</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#mas-vendido">Más vendido</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#recetas">Recetas</a>
+        <a href="#contacto" class="nav-cta">Ubicación y Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ==========================================
+         2. CARRUSEL: MÁS VENDIDO
+         ========================================== -->
+    <section id="mas-vendido" class="section-bestsellers">
+      <div class="container">
+        <div class="section-heading centered">
+          <span class="eyebrow">Favoritos de la casa</span>
+          <h1>Más vendido</h1>
+        </div>
+
+        <div class="carousel-wrapper">
+          <button type="button" id="carousel-prev" class="carousel-btn" aria-label="Anterior">&#10094;</button>
+          <div id="bestsellers-track" class="carousel-track">
+            <!-- Se llena dinámicamente desde productos.json -->
+          </div>
+          <button type="button" id="carousel-next" class="carousel-btn" aria-label="Siguiente">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <hr class="accent-divider">
+    </div>
+
+    <!-- ==========================================
+         3. GALERÍA DE PRODUCTOS POR CATEGORÍA
+         ========================================== -->
+    <section id="catalogo" class="section-catalog">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div>
+            <span class="eyebrow">Explora por pasillo</span>
+            <h2>Nuestros Productos</h2>
+          </div>
+
+          <div class="catalog-controls">
+            <input type="search" id="search-input" placeholder="Buscar jamón, queso, crema..." aria-label="Buscar producto">
+            <div id="category-pills" class="category-pills">
+              <!-- Botones de filtro rápido generados desde productos.json -->
+            </div>
+          </div>
+        </div>
+
+        <div id="categories-container" class="categories-stack"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         4. SECCIÓN DE RECETAS (TIKTOK, YOUTUBE, REVISTAS)
+         ========================================== -->
+    <section id="recetas" class="section-recipes">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Cocina con nuestros productos</span>
+          <h2>Recetas recomendadas</h2>
+          <p class="section-sub">Lee los ingredientes y pasos aquí mismo o abre recetas en YouTube, TikTok y revistas de cocina.</p>
+        </div>
+
+        <div id="recipes-grid" class="recipes-grid">
+          <!-- Se llena automáticamente con los productos que incluyen receta en productos.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         5. UBICACIÓN Y NÚMERO DE CONTACTO
+         ========================================== -->
+    <section id="contacto" class="section-contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <span class="eyebrow">Visítanos o haz tu pedido</span>
+            <h2>Ubicación y Contacto</h2>
+            <p class="contact-desc" id="store-address">Cremerías El Nene · Gustavo A. Madero, CDMX</p>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <strong>Horario:</strong>
+                <span id="store-hours">Lunes a Domingo · 8:00 AM – 8:00 PM</span>
+              </div>
+              <div class="contact-row">
+                <strong>Teléfono / WhatsApp:</strong>
+                <a href="tel:+525522053854" id="store-phone">+52 1 55 2205 3854</a>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a href="https://wa.me/5215522053854" target="_blank" rel="noopener" id="store-whatsapp" class="btn btn-whatsapp">
+                Pedir por WhatsApp
+              </a>
+              <a href="https://www.google.com/maps/place/Cremeria+El+Nene/@19.5719058,-99.1317804,20.25z/data=!4m6!3m5!1s0x85d1f71dab9dbb3f:0x1c8e650359807427!8m2!3d19.5722454!4d-99.1314373!16s%2Fg%2F11h8l182_v?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" id="store-maps-link" class="btn btn-outline">
+                Cómo llegar en Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="map-box">
+            <iframe
+              id="store-map-iframe"
+              src="https://www.google.com/maps?q=19.5722454,-99.1314373&hl=es&z=17&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Ubicación de Cremerías El Nene">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="footer-year"></span> <span id="footer-name">Cremerías El Nene</span>. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       MODAL DE RECETA (ESCRITA Y/O LINK EXTERNO)
+       ========================================== -->
+  <div id="recipe-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-recipe-title">
+    <div class="modal-card">
+      <button type="button" id="modal-close" class="modal-close" aria-label="Cerrar">&times;</button>
+      <div class="modal-tags">
+        <span class="eyebrow" id="modal-product-tag">Receta con producto</span>
+        <span class="source-pill hidden" id="modal-source-tag"></span>
+      </div>
+      <h3 id="modal-recipe-title">Título de la receta</h3>
+      <p id="modal-recipe-meta" class="modal-meta"></p>
+
+      <div id="modal-written-content" class="modal-body">
+        <h4>Ingredientes</h4>
+        <ul id="modal-ingredients"></ul>
+
+        <h4>Preparación</h4>
+        <ol id="modal-steps"></ol>
+      </div>
+
+      <div class="modal-footer">
+        <a href="#" target="_blank" rel="noopener" id="modal-external-link" class="btn btn-primary hidden">
+          Ver receta externa
+        </a>
+        <button type="button" id="modal-ok-btn" class="btn btn-outline">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
